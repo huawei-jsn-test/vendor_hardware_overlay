@@ -47,6 +47,7 @@ PRODUCT_PACKAGES += \
 	treble-overlay-huawei-EML \
 	treble-overlay-huawei-FIG \
 	treble-overlay-huawei-JKM \
+	treble-overlay-huawei-JSN \
 	treble-overlay-huawei-LLD \
 	treble-overlay-huawei-MAR \
 	treble-overlay-huawei-PIC \
